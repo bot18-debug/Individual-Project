@@ -1,0 +1,47 @@
+# Requirements for: Explainable AI for Chest X-ray Diagnosis
+# Python 3.10 or newer is recommended.
+#
+# Install with:  pip install -r requirements.txt
+#
+# Note on PyTorch: torch and torchvision must match your GPU/CUDA version.
+# On Google Colab they are already installed. On your own machine or the
+# university HPC, use the install selector at https://pytorch.org first,
+# then install the rest of this file.
+#
+# Once everything works, run "pip freeze > requirements-lock.txt" and commit it
+# so the exact versions are recorded and the results can be reproduced.
+
+# --- Deep learning (classifier: ResNet-50 transfer learning) ---
+torch
+torchvision
+
+# --- Explainability ---
+grad-cam        # the pytorch-grad-cam library (import name: pytorch_grad_cam)
+shap            # GradientExplainer for SHAP
+
+# --- Data handling and evaluation (AUC-ROC, F1, IoU, deletion/insertion) ---
+numpy
+pandas
+scikit-learn
+pillow
+opencv-python
+
+# --- Plots and figures for results and the dissertation ---
+matplotlib
+seaborn
+
+# --- Utilities ---
+tqdm            # progress bars during training
+pyyaml          # config files (learning rate, image size, seeds)
+
+# --- Notebooks (exploratory analysis and experiments) ---
+jupyter
+
+# --- Testing (unit tests for the IoU and faithfulness code) ---
+pytest
+
+# --- Demo app for the viva (optional, Sprint 7) ---
+streamlit
+
+# --- Dataset download (optional, only if you download ChestX-ray14 from Kaggle) ---
+https://www.kaggle.com/datasets/ammarkhanjadoon/chest-xray-14-dataset
