@@ -3,14 +3,8 @@
 #
 # Install with:  pip install -r requirements.txt
 #
-# Note on PyTorch: torch and torchvision must match your GPU/CUDA version.
-# On Google Colab they are already installed. On your own machine or the
-# university HPC, use the install selector at https://pytorch.org first,
-# then install the rest of this file.
 #
-# Once everything works, run "pip freeze > requirements-lock.txt" and commit it
-# so the exact versions are recorded and the results can be reproduced.
-
+#
 # --- Deep learning (classifier: ResNet-50 transfer learning) ---
 torch
 torchvision
