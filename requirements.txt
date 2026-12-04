@@ -38,4 +38,4 @@ pytest
 streamlit
 
 # --- Dataset download (optional, only if you download ChestX-ray14 from Kaggle) ---
-https://www.kaggle.com/datasets/ammarkhanjadoon/chest-xray-14-dataset
+# https://www.kaggle.com/datasets/ammarkhanjadoon/chest-xray-14-dataset
